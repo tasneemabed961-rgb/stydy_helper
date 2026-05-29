@@ -1,22 +1,21 @@
 import React, { useEffect, useState } from 'react';
 
 function Home() {
-  // عداد بسيط بيبدأ من الصورة رقم 0
+  
   const [activeIndex, setActiveIndex] = useState(0);
   const images = ["/logo.jpg", "/study2.jpg", "/study3.jpg"];
 
-  // هاد التايمر بيغير رقم الصورة كل ثانيتين تلقائياً
+   
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % images.length);
-    }, 2000); // 2000 مللي ثانية = ثانيتين
+    }, 2000);
 
-    return () => clearInterval(timer); // تنظيف التايمر عند مغادرة الصفحة
+    return () => clearInterval(timer); 
   }, []);
 
   return (
     <div>
-      {/* الكاروسيل الذكي بنظام الـ React الصافي */}
       <div className="carousel slide">
         <div className="carousel-inner">
           {images.map((img, index) => (
