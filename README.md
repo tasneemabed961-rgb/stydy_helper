@@ -1,16 +1,19 @@
-# React + Vite
+# Study Helper Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Project Description
+A frontend functional ReactJS web application designed to help students optimize their learning experience, manage daily study schedules, and access academic productivity tips.
 
-Currently, two official plugins are available:
+### Features
+- Modern UI/UX with responsive design (Desktop & Mobile).
+- Interactive study routine tracker.
+- Academic tips and resource navigator.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Technologies Used
+- ReactJS (Vite)
+- CSS3 (Custom responsive styling)
+- Git & GitHub Pages
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Setup and Installation Instructions
+1. Clone the repository:
+```bash
+   git clone [https://github.com/tasneemabed961-rgb/stydy_helper.git](https://github.com/tasneemabed961-rgb/stydy_helper.git)
