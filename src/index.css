@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+}
+
+
+nav {
+    background-color: #4a90e2;
+    color: white;
+    padding: 10px 20px;
+    display: flex;             
+    justify-content: space-between; 
+    align-items: center;       
+    flex-wrap: wrap;     
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;             
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;       
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding-bottom: 60px;
+    padding-top: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.hero h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.mybtn {
+    background-color: #4a90e2;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.mybtn:hover {
+    background-color: #357abd;
+}
+
+.tips{
+    padding: 20px;
+}
+.tip{
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 8px;
+}
+.tip:hover{
+    background-color: #eaf2fb;
+}
+.schedule {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4a90e2;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+.subjects{
+    padding: 20px;
+}
+.subject{
+    background-color: white;
+    padding:15px ;
+    margin: 15px;
+    border-radius: 8px;
+}
+.subject:hover{
+    background-color: #eaf2fb;
+}
+.form-section{
+    padding: 20px;
+    text-align:left;
+}
+input{
+    margin:10px;
+    padding: 8px;
+    width:200px;
+}
+button{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #4a90e2;
+    color: white;
+    border:none;
+}
+.about, .why{
+    font-size: 22px;
+}
+ .about, .why, .contact {
+    padding: 20px;
+    text-align: center;
+}
+.side-image{
+    text-align: center;
+}
+.side-image img{
+    
+    width: 700px;
+    height: 300px;
+}
+.subject a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.subject {
+    text-align: center;
+}
+
+.lessons {
+    padding: 20px;
+}
+
+.lesson {
+    background-color: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+}
+.next-btn {
+    text-align:right;
+    margin: 20px;
+}
+.join-btn {
+    text-align:right;
+    margin: 30px;
+}
+.hero, .about, .why, .subjects, .tips {
+    animation: slideUp 1s ease;
+}
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+.carousel {
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.carousel img {
+    width:1000;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+/*.todo {
+    padding: 20px;
+    text-align: center;
+}
+
+.task {
+    background-color: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 60%;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.task input:checked + label {
+    text-decoration: line-through;
+    color: gray;
+}*/
+.techniques {
+    padding: 20px;
+    text-align: center;
+}
+
+.tech {
+    background-color: white;
+    margin: 15px auto;
+    padding: 15px;
+    width: 60%;
+    border-radius: 8px;
+}
+.progress-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.progress {
+    background-color: #ddd;
+    width: 60%;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+.bar {
+    background-color: #4a90e2;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.todo-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 10px;
+        flex-wrap: wrap;      
+        justify-content: center;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 5px 10px;      
+    }
+
+    nav ul li a {
+        font-size: 14px;       
+    }
+}
